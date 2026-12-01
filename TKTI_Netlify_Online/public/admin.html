@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>TKTI — Admin boshqaruvi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/admin.js" defer></script>
+  <style>
+    body{font-family:Inter,system-ui,sans-serif;background:#f4f7fb;color:#0f172a}
+    :focus-visible{outline:3px solid #00875a;outline-offset:3px}
+    button:disabled{opacity:.55;cursor:wait}
+  </style>
+</head>
+<body class="min-h-screen">
+  <header class="border-b border-white/10 bg-[#071a3d] text-white">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
+      <a href="/" class="flex items-center gap-3">
+        <img src="/tiki-logo.png" alt="TKTI logotipi" width="44" height="44" class="h-11 w-11 rounded-lg bg-white object-contain" />
+        <span><strong class="block text-sm">TKTI Stipendiya 2026</strong><span class="text-xs text-slate-300">Admin boshqaruvi</span></span>
+      </a>
+      <a href="/" class="rounded-lg border border-white/20 px-3 py-2 text-xs font-semibold hover:bg-white/10">Asosiy sayt</a>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-4 py-8 sm:px-6">
+    <p id="admin-loading" role="status" class="py-16 text-center text-sm text-slate-500">Sessiya tekshirilmoqda...</p>
+
+    <section id="admin-login" class="mx-auto mt-8 hidden max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:mt-16 sm:p-8">
+      <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-[#0052cc]" aria-hidden="true">
+        <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v3"/></svg>
+      </div>
+      <h1 class="text-2xl font-extrabold tracking-tight">Admin panelga kirish</h1>
+      <p class="mt-2 text-sm leading-relaxed text-slate-500">Nomzodlarning arizalarini boshqarish uchun kirish kodini kiriting.</p>
+      <form id="admin-auth-form" class="mt-6 space-y-4">
+        <div>
+          <label for="admin-password-input" class="mb-2 block text-sm font-semibold">Kirish kodi</label>
+          <input type="password" id="admin-password-input" name="password" required maxlength="200" autocomplete="current-password" placeholder="Admin paroli" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:border-[#0052cc] focus:outline-none" />
+        </div>
+        <p id="admin-auth-error" role="alert" class="hidden rounded-lg bg-rose-50 p-3 text-sm text-rose-700"></p>
+        <button id="admin-login-button" type="submit" class="w-full rounded-xl bg-[#0052cc] px-4 py-3 text-sm font-bold text-white hover:bg-blue-700">Kirish</button>
+      </form>
+    </section>
+
+    <section id="admin-dashboard" class="hidden" aria-labelledby="dashboard-heading">
+      <div class="mb-6 flex flex-wrap items-center justify-between gap-4">
+        <div><h1 id="dashboard-heading" class="text-2xl font-extrabold tracking-tight">Nomzodlar arizalari</h1><p class="mt-1 text-sm text-slate-500">Stipendiya tanloviga ro‘yxatdan o‘tgan talabalar</p></div>
+        <div class="flex flex-wrap gap-2">
+          <button id="admin-refresh" type="button" class="rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-bold hover:bg-slate-50">Yangilash</button>
+          <button type="button" onclick="exportRegistrationsCSV()" class="rounded-xl bg-[#00875a] px-4 py-2.5 text-xs font-bold text-white hover:bg-emerald-700">Excel (CSV) yuklash</button>
+          <button id="admin-logout" type="button" onclick="logoutAdmin()" class="rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-bold hover:bg-slate-50">Chiqish</button>
+        </div>
+      </div>
+      <p id="admin-data-error" role="alert" class="mb-4 hidden rounded-xl border border-rose-200 bg-rose-50 p-4 text-sm text-rose-700"></p>
+      <div id="admin-stats-grid" class="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5"></div>
+      <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <div class="flex flex-col gap-3 border-b border-slate-100 bg-slate-50 p-4 sm:flex-row">
+          <label for="admin-search" class="sr-only">Nomzodlarni qidirish</label>
+          <input id="admin-search" type="search" oninput="renderAdminTable()" placeholder="Ism, fakultet, guruh yoki telefon bo‘yicha qidirish..." class="min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm" />
+          <label for="admin-filter-scholarship" class="sr-only">Stipendiya turi</label>
+          <select id="admin-filter-scholarship" onchange="renderAdminTable()" class="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm sm:max-w-xs">
+            <option value="all">Barcha stipendiyalar</option>
+            <option value="Prezident davlat stipendiyasi">Prezident davlat stipendiyasi</option>
+            <option value="Islom Karimov nomli stipendiya">Islom Karimov nomli stipendiya</option>
+            <option value="Abu Rayhon Beruniy nomli stipendiya">Abu Rayhon Beruniy nomli stipendiya</option>
+            <option value="Atoqli olimlar stipendiyasi (TKTI ichki)">Atoqli olimlar stipendiyasi (TKTI ichki)</option>
+          </select>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full min-w-[850px] text-left text-xs">
+            <thead class="border-b border-slate-200 bg-slate-50 text-slate-600"><tr><th class="px-3 py-3">T/r</th><th class="px-3 py-3">Ism va familiya</th><th class="px-3 py-3">Fakultet</th><th class="px-3 py-3">Guruh</th><th class="px-3 py-3">Stipendiya turi</th><th class="px-3 py-3">Telefon</th><th class="px-3 py-3">Sana</th><th class="px-3 py-3 text-right">Amal</th></tr></thead>
+            <tbody id="admin-table-body" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
