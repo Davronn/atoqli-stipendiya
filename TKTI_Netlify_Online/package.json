@@ -1,0 +1,14 @@
+{
+  "name": "tkti-stipendiya-online",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/check-build.mjs",
+    "dev": "npx netlify-cli dev",
+    "deploy": "npx netlify-cli deploy --build --prod",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": { "@netlify/database": "latest" }
+}

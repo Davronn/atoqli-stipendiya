@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="uz" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TKTI Stipendiya Yo‘l Xaritasi 2026 — Iqtidorli talabalar qo‘llanmasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            tkti: {
+              dark: '#071a3d',
+              blue: '#0052CC',
+              green: '#00875A',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f4f7fb;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+
+    /* Subtle clean chemical & startup dot pattern background */
+    .bg-grid-pattern {
+      background-image: radial-gradient(rgba(0, 82, 204, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    /* Custom range slider styling */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 8px;
+      border-radius: 9999px;
+      background: #e2e8f0;
+      outline: none;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #0052CC, #00875A);
+      cursor: pointer;
+      border: 3px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.25);
+      transition: transform 0.15s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.12);
+    }
+
+    .fade-in {
+      animation: fadeIn 0.25s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+<style>button:disabled{opacity:.55;cursor:wait} :focus-visible{outline:3px solid #00875a;outline-offset:3px} section{scroll-margin-top:90px}</style></head>
+<body class="bg-grid-pattern antialiased selection:bg-emerald-200 selection:text-slate-900">
+
+  <!-- ==================== 1. TOP NAVIGATION BAR ==================== -->
+  <nav class="sticky top-0 z-40 border-b border-white/15 bg-[#071a3d]/95 text-white backdrop-blur-md shadow-sm">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+      <a href="#" class="flex items-center gap-3">
+        <!-- Inline SVG TKTI Emblem -->
+        <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white from-[#0052CC] to-[#00875A] p-2 shadow-md ring-2 ring-white/20">
+          <span class="text-sm font-black text-blue-800">TKTI</span>
+        </div>
+        <div class="leading-tight">
+          <p class="text-sm font-extrabold tracking-tight text-white">TKTI Stipendiya 2026</p>
+          <p class="text-[11px] font-medium text-emerald-300">Iqtidorli talabalar yo‘l xaritasi</p>
+        </div>
+      </a>
+
+      <div class="hidden items-center gap-5 text-xs font-semibold text-slate-200 md:flex">
+        <a href="#stipendiyalar" class="hover:text-emerald-300 transition">Stipendiyalar</a>
+        <a href="#test-sinovlari" class="hover:text-emerald-300 transition">BMBA Testlari</a>
+        <a href="#kalkulyator" class="hover:text-emerald-300 transition">Kalkulyator</a>
+        <a href="#yol-xaritasi" class="hover:text-emerald-300 transition">Harakatlar rejasi</a>
+        <a href="#royxatdan-otish" class="rounded-xl bg-emerald-500 px-3.5 py-1.5 font-bold text-white shadow hover:bg-emerald-400 transition">Ro‘yxatdan o‘tish</a>
+      </div>
+
+      <button type="button" onclick="openAdminAuth()"
+              class="inline-flex items-center gap-1.5 rounded-xl border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold text-slate-100 hover:bg-white/20 hover:text-white transition">
+        <svg class="h-3.5 w-3.5 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+          <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+        </svg>
+        <span>Admin</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <header class="relative overflow-hidden bg-gradient-to-br from-[#071a3d] via-[#0044aa] to-[#006b47] text-white">
+    <!-- Pure SVG Decorative Molecule & Hexagon Background -->
+    <svg class="pointer-events-none absolute -top-10 -right-10 h-96 w-96 text-white/[0.06]" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+      <polygon points="100,15 170,55 170,135 100,175 30,135 30,55" stroke="currentColor" stroke-width="3" />
+      <polygon points="100,40 148,68 148,122 100,150 52,122 52,68" stroke="currentColor" stroke-width="2" stroke-dasharray="6 6" />
+      <circle cx="100" cy="15" r="5" fill="#34d399" />
+      <circle cx="170" cy="135" r="5" fill="#fbbf24" />
+      <circle cx="30" cy="135" r="5" fill="#38bdf8" />
+    </svg>
+    <div class="pointer-events-none absolute -bottom-24 -left-20 h-72 w-72 rounded-full bg-emerald-400/20 blur-3xl"></div>
+
+    <div class="relative mx-auto max-w-6xl px-4 pt-10 pb-14 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="inline-flex items-center gap-2 rounded-full border border-emerald-300/35 bg-white/10 px-4 py-1.5 text-xs font-semibold tracking-wide text-emerald-200 backdrop-blur-sm sm:text-sm">
+          <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          TKTI • Startaplarni rivojlantirish va ekotizimni joriy etish bo‘limi
+        </span>
+
+        <h1 class="mt-4 text-3xl font-black tracking-tight text-white sm:text-5xl leading-tight">
+          Bugungi harakat — <span class="text-amber-300">ertangi yuksak marra!</span>
+        </h1>
+        <p class="mt-4 text-base text-slate-100/95 sm:text-lg leading-relaxed">
+          Ushbu interaktiv qo‘llanma TKTI talabalariga stipendiya tanlovlarining aniq va tüshunarli qoidalarini bir joyda taqdim etadi. O‘zingizga mos stipendiyani tanlang, ballaringizni hisoblang va g‘oliblik sari dadil qadam tashlang!
+        </p>
+
+        <!-- Quick Action Buttons -->
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#stipendiyalar" class="rounded-xl bg-amber-400 px-5 py-2.5 text-sm font-bold text-slate-950 shadow-lg hover:bg-amber-300 transition">
+            Stipendiyalarni ko‘rish
+          </a>
+          <a href="#royxatdan-otish" class="rounded-xl bg-emerald-500 px-5 py-2.5 text-sm font-bold text-white shadow-lg hover:bg-emerald-400 transition">
+            Nomzod sifatida ro‘yxatdan o‘tish
+          </a>
+          <button type="button" onclick="openRulesModal()" class="rounded-xl border border-white/25 bg-white/10 px-4 py-2.5 text-sm font-semibold text-white backdrop-blur-sm hover:bg-white/20 transition">
+            Rasmiy huquqiy asoslar
+          </button>
+        </div>
+      </div>
+
+      <!-- 4 Benefit Cards: "Stipendiya yutsangiz nima beradi?" -->
+      <div class="mt-10">
+        <p class="mb-3 text-xs font-bold uppercase tracking-widest text-amber-300">
+          Stipendiya yutsangiz nima beradi?
+        </p>
+        <div class="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur-sm transition hover:bg-white/15">
+            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-400/25 text-amber-300">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 6v12M9 9.5a3 3 0 0 1 6 0c0 2-6 2-6 4a3 3 0 0 0 6 0" />
+              </svg>
+            </div>
+            <h3 class="mt-3 text-sm font-bold text-white">Moddiy mustaqillik</h3>
+            <p class="mt-1 text-xs text-slate-200 leading-relaxed">Har oy barqaror yuqori davlat stipendiyasi yoki 100% gacha qo‘shimcha oylik to‘lov.</p>
+          </div>
+
+          <div class="rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur-sm transition hover:bg-white/15">
+            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-sky-400/25 text-sky-300">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <h3 class="mt-3 text-sm font-bold text-white">Magistraturaga imtiyoz</h3>
+            <p class="mt-1 text-xs text-slate-200 leading-relaxed">Prezident va nomli davlat stipendiatlari uchun magistratura va doktoranturaga tanlovlarsiz kirish.</p>
+          </div>
+
+          <div class="rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur-sm transition hover:bg-white/15">
+            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-400/25 text-emerald-300">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <path d="m9 15 2 2 4-4" />
+              </svg>
+            </div>
+            <h3 class="mt-3 text-sm font-bold text-white">Ilmiy nufuz va rezyume</h3>
+            <p class="mt-1 text-xs text-slate-200 leading-relaxed">Vazirlik yoki institutning rasmiy guvohnomasi hamda yirik korxonalarda yuqori e’tirof.</p>
+          </div>
+
+          <div class="rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur-sm transition hover:bg-white/15">
+            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-purple-400/25 text-purple-300">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </div>
+            <h3 class="mt-3 text-sm font-bold text-white">Xalqaro imkoniyatlar</h3>
+            <p class="mt-1 text-xs text-slate-200 leading-relaxed">Xalqaro grantlar, inkubatsiya dasturlari va startap loyihalarni moliyalashtirishda katta ustunlik.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 py-12 space-y-16 sm:px-6 lg:px-8">
+
+    <!-- ==================== 3. 4 TA ASOSIY STIPENDIYA ==================== -->
+    <section id="stipendiyalar" class="scroll-mt-20">
+      <div class="mb-6 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-[#0052CC]">1-bo‘lim • Stipendiya turlari</span>
+          <h2 class="mt-1 text-2xl font-extrabold text-slate-900 sm:text-3xl">TKTI talabalari uchun 4 ta asosiy stipendiya</h2>
+          <p class="mt-1 text-sm text-slate-600 sm:text-base">Kerakli stipendiya kartochkasini bosing — nizom talablari, muddatlar va baholash mezonlari darhol ochiladi:</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://lex.uz/acts/-1399382" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-1 rounded-xl border border-blue-200 bg-white px-3 py-1.5 text-xs font-bold text-[#0052CC] hover:bg-blue-50 transition">
+            Lex.uz: VMQ-226 ↗
+          </a>
+          <a href="https://lex.uz/uz/docs/-7967393" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-1 rounded-xl bg-[#0052CC] px-3 py-1.5 text-xs font-bold text-white hover:bg-blue-700 transition">
+            Lex.uz: VMQ-840 ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- 4 Interactive Selector Cards -->
+      <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <button type="button" onclick="selectScholarship('prezident')" id="card-prezident"
+                class="scholarship-card flex flex-col items-start rounded-2xl border-2 border-amber-400 bg-white p-5 text-left shadow-md transition-all hover:-translate-y-0.5">
+          <div class="flex w-full items-center justify-between">
+            <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-100 text-amber-600">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m2 4 3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14" />
+              </svg>
+            </span>
+            <span class="rounded-full bg-amber-100 px-2.5 py-1 text-[11px] font-bold text-amber-800">Eng nufuzli</span>
+          </div>
+          <h3 class="mt-3 text-base font-bold text-slate-900">Prezident davlat stipendiyasi</h3>
+          <p class="mt-1 text-xs text-slate-500">Bakalavr (oxirgi 2 kurs) va Magistratura</p>
+        </button>
+
+        <button type="button" onclick="selectScholarship('karimov')" id="card-karimov"
+                class="scholarship-card flex flex-col items-start rounded-2xl border-2 border-slate-200 bg-white p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#0052CC]/50">
+          <div class="flex w-full items-center justify-between">
+            <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-100 text-[#0052CC]">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6" />
+              </svg>
+            </span>
+            <span class="rounded-full bg-blue-50 px-2.5 py-1 text-[11px] font-bold text-blue-700">OTMda 1 ta kvota</span>
+          </div>
+          <h3 class="mt-3 text-base font-bold text-slate-900">Islom Karimov stipendiyasi</h3>
+          <p class="mt-1 text-xs text-slate-500">Bakalavr (oxirgi 2 kurs • Kunduzgi)</p>
+        </button>
+
+        <button type="button" onclick="selectScholarship('beruniy')" id="card-beruniy"
+                class="scholarship-card flex flex-col items-start rounded-2xl border-2 border-slate-200 bg-white p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#00875A]/50">
+          <div class="flex w-full items-center justify-between">
+            <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-100 text-[#00875A]">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 3h6M10 3v5l-4.5 7.5A2 2 0 0 0 7.2 18.5h9.6a2 2 0 0 0 1.7-3L14 8V3" />
+              </svg>
+            </span>
+            <span class="rounded-full bg-emerald-100 px-2.5 py-1 text-[11px] font-bold text-emerald-800">TKTIga eng mos!</span>
+          </div>
+          <h3 class="mt-3 text-base font-bold text-slate-900">Abu Rayhon Beruniy stipendiyasi</h3>
+          <p class="mt-1 text-xs text-slate-500">Texnika, kimyo va texnologiya profili</p>
+        </button>
+
+        <button type="button" onclick="selectScholarship('atoqli')" id="card-atoqli"
+                class="scholarship-card flex flex-col items-start rounded-2xl border-2 border-slate-200 bg-white p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-purple-300">
+          <div class="flex w-full items-center justify-between">
+            <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-purple-100 text-purple-700">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </span>
+            <span class="rounded-full bg-purple-100 px-2.5 py-1 text-[11px] font-bold text-purple-800">TKTI ichki • 6 nom</span>
+          </div>
+          <h3 class="mt-3 text-base font-bold text-slate-900">Atoqli olimlar stipendiyasi</h3>
+          <p class="mt-1 text-xs text-slate-500">1-kurs (2-sem.) dan 4-kursgacha • 100% gacha</p>
+        </button>
+      </div>
+
+      <!-- Detailed Scholarship Content -->
+      <div id="scholarship-detail" class="mt-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm fade-in">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- ==================== 4. BMBA MAXSUS TEST SINOVLARI ==================== -->
+    <section id="test-sinovlari" class="scroll-mt-20">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-[#0052CC]">2-bo‘lim • Prezident va nomli davlat stipendiyalari uchun</span>
+        <h2 class="mt-1 text-2xl font-extrabold text-slate-900 sm:text-3xl">BMBA Maxsus Test Sinovlari (30 ballgacha)</h2>
+        <p class="mt-1 text-sm text-slate-600 sm:text-base">Bilim va malakalarni baholash agentligi (BMBA) tomonidan o‘tkaziladigan 3 ta majburiy fan bo‘yicha tayyorgarlik darajasi:</p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-5 md:grid-cols-3">
+        <!-- O‘zbekiston tarixi -->
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-[#0052CC]/40">
+          <div class="flex items-center justify-between">
+            <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-100 text-amber-700 font-extrabold text-xs">TARIX</span>
+            <span class="rounded-full bg-slate-100 px-2.5 py-1 text-xs font-bold text-slate-700">10 ballgacha</span>
+          </div>
+          <h3 class="mt-4 text-lg font-bold text-slate-900">O‘zbekiston tarixi</h3>
+          <p class="mt-2 text-xs font-semibold uppercase tracking-wide text-[#0052CC]">Tayyorgarlik darajasi:</p>
+          <ul class="mt-2 space-y-1.5 text-sm text-slate-600">
+            <li>• Qadimgi davrdan hozirgi kungacha bo‘lgan muhim sanalar va sulolalar;</li>
+            <li>• Buyuk allomalar (Beruniy, Ibn Sino, Ulug‘bek va b.) merosi;</li>
+            <li>• Mustaqillik yillaridagi davlat islohotlari va Konstitutsiya asoslari.</li>
+          </ul>
+        </div>
+
+        <!-- Chet tili -->
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-[#0052CC]/40">
+          <div class="flex items-center justify-between">
+            <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-100 text-[#0052CC] font-extrabold text-xs">B1–B2</span>
+            <span class="rounded-full bg-slate-100 px-2.5 py-1 text-xs font-bold text-slate-700">10 ballgacha</span>
+          </div>
+          <h3 class="mt-4 text-lg font-bold text-slate-900">Chet tili (MDH tillaridan tashqari)</h3>
+          <p class="mt-2 text-xs font-semibold uppercase tracking-wide text-[#0052CC]">Tayyorgarlik darajasi:</p>
+          <ul class="mt-2 space-y-1.5 text-sm text-slate-600">
+            <li>• Ingliz, nemis yoki fransuz tilidan kamida <strong>B1–B2 daraja</strong> (grammatika va matn tahlili);</li>
+            <li>• Institut til kafedrasida maxsus komissiya bilan o‘g‘zaki suhbat;</li>
+            <li>• O‘z ilmiy ishini xorijiy tilda qisqacha bayon eta olish ko‘nikmasi.</li>
+          </ul>
+        </div>
+
+        <!-- Axborot texnologiyalari -->
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-[#0052CC]/40">
+          <div class="flex items-center justify-between">
+            <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-100 text-[#00875A] font-extrabold text-xs">IT</span>
+            <span class="rounded-full bg-slate-100 px-2.5 py-1 text-xs font-bold text-slate-700">10 ballgacha</span>
+          </div>
+          <h3 class="mt-4 text-lg font-bold text-slate-900">Axborot texnologiyalari (IT)</h3>
+          <p class="mt-2 text-xs font-semibold uppercase tracking-wide text-[#00875A]">Tayyorgarlik darajasi:</p>
+          <ul class="mt-2 space-y-1.5 text-sm text-slate-600">
+            <li>• MS Word, Excel (formulalar, jadvallar) va PowerPoint bilan ishlash;</li>
+            <li>• Axborot xavfsizligi, bulutli texnologiyalar va raqamli platformalar;</li>
+            <li>• Sun’iy intellekt asoslari va ilmiy ma’lumotlar bazalaridan foydalanish.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 55% Threshold Alert -->
+      <div class="mt-5 flex flex-col gap-3 rounded-2xl border border-rose-200 bg-rose-50/90 p-5 sm:flex-row sm:items-center">
+        <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-rose-600 text-white font-black text-sm">55%</div>
+        <div class="text-sm text-rose-950">
+          <p class="font-bold">Muhim qoida (VMQ-840, 8⁴-band):</p>
+          <p class="mt-0.5 text-rose-800">
+            BMBA test sinovlarida to‘plash mumkin bo‘lgan maksimal ballning kamida <strong>55 foizini</strong> (30 balldan kamida <strong>16.5 ball</strong>) to‘play olmagan yoki testga qatnashmagan talabgorlar hujjat ballari yuqori bo‘lsa ham stipendiyaga <strong>tavsiya etilmaydi!</strong>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. 2 REJIMLI 100 BALLIK KALKULYATOR ==================== -->
+    <section id="kalkulyator" class="scroll-mt-20">
+      <div class="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-[#0052CC]">3-bo‘lim • O‘z imkoniyatingni hisobla</span>
+          <h2 class="mt-1 text-2xl font-extrabold text-slate-900 sm:text-3xl">100 ballik interaktiv kalkulyator</h2>
+          <p class="mt-1 text-sm text-slate-600">Stipendiya turini tanlang va slayderlar orqali o‘z natijangizni tekshiring:</p>
+        </div>
+
+        <!-- Mode Toggle Buttons -->
+        <div class="inline-flex rounded-xl border border-slate-200 bg-white p-1 shadow-sm">
+          <button type="button" onclick="setCalcMode('davlat')" id="btn-calc-davlat"
+                  class="rounded-lg bg-[#0052CC] px-4 py-2 text-xs font-bold text-white transition">
+            Davlat stipendiyalari (VMQ-840)
+          </button>
+          <button type="button" onclick="setCalcMode('atoqli')" id="btn-calc-atoqli"
+                  class="rounded-lg px-4 py-2 text-xs font-bold text-slate-600 hover:text-slate-900 transition">
+            Atoqli olimlar (TKTI)
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
+        <!-- Sliders Column -->
+        <div id="calc-sliders-container" class="space-y-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm lg:col-span-7 sm:p-6">
+          <!-- Populated dynamically by JS -->
+        </div>
+
+        <!-- Score Result Column -->
+        <div class="flex flex-col justify-between rounded-2xl bg-gradient-to-br from-[#071a3d] via-[#0044aa] to-[#006b47] p-6 text-white shadow-lg lg:col-span-5">
+          <div>
+            <span id="calc-mode-badge" class="inline-block rounded-full bg-white/15 px-3 py-1 text-xs font-semibold text-emerald-200">
+              Davlat stipendiyalari (VMQ-840 • 100 ball)
+            </span>
+
+            <div class="mt-6 flex items-baseline gap-2">
+              <span id="calc-total-score" class="text-6xl font-black tracking-tight text-amber-300">0</span>
+              <span class="text-xl font-bold text-slate-300">/ 100 ball</span>
+            </div>
+
+            <!-- Progress bar -->
+            <div class="mt-4 h-3 w-full overflow-hidden rounded-full bg-white/15">
+              <div id="calc-progress-bar" class="h-full rounded-full bg-gradient-to-r from-amber-400 to-emerald-400 transition-all duration-300" style="width: 0%"></div>
+            </div>
+
+            <div id="calc-status-box" class="mt-6 rounded-xl border border-white/15 bg-white/10 p-4 text-sm leading-relaxed">
+              <!-- Status feedback populated by JS -->
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/15 flex items-center justify-between text-xs text-slate-200">
+            <span>Minimal o‘tish chegarasi:</span>
+            <span id="calc-min-pass" class="font-bold text-amber-300">Testdan kamida 55% (16.5/30)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. KURSLAR BO‘YIChA HARAKATLAR REJASI ==================== -->
+    <section id="yol-xaritasi" class="scroll-mt-20">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-[#00875A]">4-bo‘lim • Bosqichma-bosqich harakatlar rejasi</span>
+        <h2 class="mt-1 text-2xl font-extrabold text-slate-900 sm:text-3xl">Kursingizni tanlang — nima qilish kerakligini biling</h2>
+        <p class="mt-1 text-sm text-slate-600">Bajargan vazifalaringizni belgilab boring va tayyorgarlik darajangizni kuzating:</p>
+      </div>
+
+      <!-- Course Tabs -->
+      <div class="flex flex-wrap gap-2" id="course-tabs">
+        <button type="button" onclick="selectCourse('1-kurs')" data-course="1-kurs"
+                class="course-tab rounded-xl bg-[#0052CC] px-4 py-2.5 text-xs font-bold text-white shadow-sm transition sm:text-sm">
+          1-kurs (Poydevor)
+        </button>
+        <button type="button" onclick="selectCourse('2-kurs')" data-course="2-kurs"
+                class="course-tab rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-bold text-slate-700 hover:border-[#0052CC] transition sm:text-sm">
+          2-kurs (Ilk g‘alaba)
+        </button>
+        <button type="button" onclick="selectCourse('3-kurs')" data-course="3-kurs"
+                class="course-tab rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-bold text-slate-700 hover:border-[#0052CC] transition sm:text-sm">
+          3-kurs (Asosiy start)
+        </button>
+        <button type="button" onclick="selectCourse('4-kurs')" data-course="4-kurs"
+                class="course-tab rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-bold text-slate-700 hover:border-[#0052CC] transition sm:text-sm">
+          4-kurs (Final marra)
+        </button>
+        <button type="button" onclick="selectCourse('magistr')" data-course="magistr"
+                class="course-tab rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-bold text-slate-700 hover:border-[#0052CC] transition sm:text-sm">
+          Magistratura
+        </button>
+      </div>
+
+      <!-- Checklist Card -->
+      <div class="mt-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+        <div class="flex flex-col justify-between gap-2 border-b border-slate-100 pb-4 sm:flex-row sm:items-center">
+          <div>
+            <h3 id="course-title" class="text-lg font-extrabold text-slate-900">1-kurs talabasi uchun harakatlar rejasi</h3>
+            <p id="course-subtitle" class="text-xs text-slate-500 mt-0.5">Ilmiy rahbar topish, baholarni ushlash va Atoqli olimlar stipendiyasiga tayyorgarlik</p>
+          </div>
+          <span id="course-progress-badge" class="inline-flex items-center rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-[#00875A]">
+            0 / 5 bajarildi
+          </span>
+        </div>
+
+        <div id="course-checklist-items" class="mt-4 space-y-3">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. RO‘YXATDAN O‘TISh FORMASI ==================== -->
+    <section id="royxatdan-otish" class="scroll-mt-20">
+      <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
+        <!-- Registration Form -->
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm lg:col-span-7 sm:p-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-[#0052CC]">5-bo‘lim • Nomzodlar bazasi</span>
+          <h2 class="mt-1 text-2xl font-extrabold text-slate-900">Stipendiya nomzodi sifatida ro‘yxatdan o‘ting</h2>
+          <p class="mt-1 text-sm text-slate-600">
+            Ma’lumotlaringizni qoldiring — TKTI Startaplarni rivojlantirish va ekotizimni joriy etish bo‘limi siz bilan bog‘lanib, hujjatlarni tayyorlashda amaliy yordam beradi.
+          </p>
+
+          <form id="registration-form" class="mt-6 space-y-4">
+            <div>
+              <label for="reg-fullname" class="block text-xs font-bold text-slate-700">Ism va familiya *</label>
+              <input type="text" id="reg-fullname" minlength="3" maxlength="120" autocomplete="name" required placeholder="Masalan: Karimov Sardor Bahodirovich"
+                     class="mt-1.5 w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-900 focus:border-[#0052CC] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0052CC]/20" />
+            </div>
+
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div>
+                <label for="reg-faculty" class="block text-xs font-bold text-slate-700">Fakultet *</label>
+                <input type="text" id="reg-faculty" maxlength="160" required placeholder="Masalan: Neft va gaz texnologiyalari fakulteti"
+                       class="mt-1.5 w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-900 focus:border-[#0052CC] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0052CC]/20" />
+              </div>
+
+              <div>
+                <label for="reg-group" class="block text-xs font-bold text-slate-700">Guruh *</label>
+                <input type="text" id="reg-group" maxlength="40" required placeholder="Masalan: 21-24 yoki M-12-25"
+                       class="mt-1.5 w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-900 focus:border-[#0052CC] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0052CC]/20" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div>
+                <label for="reg-scholarship" class="block text-xs font-bold text-slate-700">Qaysi stipendiyaga topshirmoqchisiz? *</label>
+                <select id="reg-scholarship" required
+                        class="mt-1.5 w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-900 focus:border-[#0052CC] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0052CC]/20">
+                  <option value="">Stipendiyani tanlang...</option>
+                  <option value="Prezident davlat stipendiyasi">Prezident davlat stipendiyasi</option>
+                  <option value="Islom Karimov nomli stipendiya">Islom Karimov nomli stipendiya</option>
+                  <option value="Abu Rayhon Beruniy nomli stipendiya">Abu Rayhon Beruniy nomli stipendiya</option>
+                  <option value="Atoqli olimlar stipendiyasi (TKTI ichki)">Atoqli olimlar stipendiyasi (TKTI ichki)</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="reg-phone" class="block text-xs font-bold text-slate-700">Telefon raqami *</label>
+                <input type="tel" id="reg-phone" maxlength="30" autocomplete="tel" required placeholder="+998 90 123 45 67"
+                       class="mt-1.5 w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-900 focus:border-[#0052CC] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0052CC]/20" />
+              </div>
+            </div>
+
+            <div id="reg-feedback" class="hidden rounded-xl p-3.5 text-sm font-medium" role="status" aria-live="polite"></div>
+
+            <button type="submit" id="reg-submit-btn"
+                    class="w-full rounded-xl bg-gradient-to-r from-[#0052CC] to-[#00875A] px-6 py-3.5 text-sm font-bold text-white shadow-md hover:opacity-95 transition disabled:opacity-60">
+              Ro‘yxatdan o‘tish va yuborish
+            </button>
+          </form>
+        </div>
+
+        <!-- Official Contact & Support Side Card -->
+        <div class="flex flex-col justify-between rounded-2xl bg-gradient-to-br from-[#071a3d] via-[#0044aa] to-[#006b47] p-6 text-white shadow-md lg:col-span-5 sm:p-8">
+          <div>
+            <span class="inline-block rounded-full bg-white/15 px-3 py-1 text-xs font-semibold text-amber-300">
+              Qo‘llab-quvvatlash markazi
+            </span>
+            <h3 class="mt-4 text-xl font-extrabold">Savollaringiz bormi? Yordam beramiz!</h3>
+            <p class="mt-2 text-sm text-slate-200 leading-relaxed">
+              Ilmiy maqola yozish, ilmiy rahbar topish, startap loyiha boshlash yoki stipendiya papkasini to‘g‘ri yig‘ısh bo‘yicha bo‘limimizga murojaat qiling.
+            </p>
+
+            <div class="mt-6 space-y-3 text-sm">
+              <div class="flex items-start gap-3 rounded-xl bg-white/10 p-3.5">
+                <svg class="mt-0.5 h-5 w-5 shrink-0 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6" />
+                </svg>
+                <div>
+                  <p class="font-bold text-white">TKTI Asosiy bino</p>
+                  <p class="text-xs text-slate-200">Startaplarni rivojlantirish va ekotizimni joriy etish bo‘limi</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 rounded-xl bg-white/10 p-3.5">
+                <svg class="mt-0.5 h-5 w-5 shrink-0 text-emerald-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+                <div>
+                  <p class="font-bold text-white">Qabul vaqti</p>
+                  <p class="text-xs text-slate-200">Dushanba – Juma, soat 09:00 dan 17:00 gacha</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 rounded-xl border border-white/15 bg-black/20 p-3.5 text-xs text-slate-200">
+            <strong>Eslatma:</strong> Hujjat topshirish muddatlari yaqinlashganda ro‘yxatdan o‘tgan talabalarga qo‘shimcha seminar va hujjat tekshiruvi kuni ma’lum qilinadi.
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 9. FOOTER & OFFICIAL CONTACT BLOCK ==================== -->
+  <footer class="border-t border-slate-200 bg-white pt-10 pb-8">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <!-- Official Telegram & Specialist Cards -->
+      <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+        <!-- Rasmiy Telegram guruh -->
+        <a href="https://t.me/tkti_iqtidorli_talabalar" target="_blank" rel="noopener noreferrer"
+           class="group flex items-center justify-between rounded-2xl border border-blue-200 bg-blue-50/70 p-5 transition hover:border-[#0052CC] hover:bg-blue-50 shadow-sm">
+          <div class="flex items-center gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#0052CC] text-white shadow">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m22 2-7 20-4-9-9-4Z" />
+                <path d="M22 2 11 13" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-[#0052CC]">Rasmiy Telegram guruh</p>
+              <p class="mt-0.5 text-base font-extrabold text-slate-900 group-hover:text-[#0052CC] transition">@tkti_iqtidorli_talabalar</p>
+              <p class="text-xs text-slate-600">Barcha e’lonlar, tanlovlar va iqtidorli talabalar hamjamiyati</p>
+            </div>
+          </div>
+          <span class="hidden sm:inline-flex rounded-xl bg-[#0052CC] px-3.5 py-2 text-xs font-bold text-white group-hover:bg-blue-700 transition">
+            Qo‘shilish ↗
+          </span>
+        </a>
+
+        <!-- Bo‘lim mutaxassisi -->
+        <a href="https://t.me/mavlonovdan" target="_blank" rel="noopener noreferrer"
+           class="group flex items-center justify-between rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5 transition hover:border-[#00875A] hover:bg-emerald-50 shadow-sm">
+          <div class="flex items-center gap-4">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#00875A] text-white shadow">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-[#00875A]">Bo‘lim mutaxassisi</p>
+              <p class="mt-0.5 text-base font-extrabold text-slate-900 group-hover:text-[#00875A] transition">Muzaffar Mavlonov — @mavlonovdan</p>
+              <p class="text-xs text-slate-600">Stipendiyalar va iqtidorli talabalar bo‘yicha shaxsiy murojaat</p>
+            </div>
+          </div>
+          <span class="hidden sm:inline-flex rounded-xl bg-[#00875A] px-3.5 py-2 text-xs font-bold text-white group-hover:bg-emerald-700 transition">
+            Yozish ↗
+          </span>
+        </a>
+      </div>
+
+      <!-- Bottom Caption -->
+      <div class="mt-8 flex flex-col items-center justify-between gap-4 border-t border-slate-100 pt-6 text-xs text-slate-600 sm:flex-row">
+        <div>
+          <p class="font-bold text-slate-800">Toshkent kimyo-texnologiya instituti — Startaplarni rivojlantirish va ekotizimni joriy etish bo‘limi.</p>
+          <p class="text-[11px] text-slate-500 mt-0.5">© 2026 TKTI Iqtidorli talabalar yo‘l xaritasi</p>
+        </div>
+
+        <button type="button" onclick="openAdminAuth()"
+                class="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 font-semibold text-slate-600 hover:border-[#0052CC] hover:text-[#0052CC] transition">
+          Admin panel
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL 1: RASMIY NIZOMLAR ==================== -->
+  <div id="rules-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 p-4 backdrop-blur-sm">
+    <div class="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl bg-white p-6 shadow-2xl fade-in">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <h3 class="text-lg font-extrabold text-slate-900">Rasmiy me’yoriy-huquqiy hujjatlar</h3>
+        <button type="button" onclick="closeRulesModal()" class="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700">✕</button>
+      </div>
+
+      <div class="mt-4 space-y-4 text-sm text-slate-700">
+        <div class="rounded-xl border border-blue-100 bg-blue-50/70 p-4">
+          <p class="font-bold text-[#0052CC]">1. Prezident va nomli davlat stipendiyalari (VMQ-226 / VMQ-840)</p>
+          <p class="mt-1 text-xs leading-relaxed">
+            O‘zbekiston Respublikasi Vazirlar Mahkamasining 2008-yil 13-oktabrdagi <strong>226-son qarori</strong> (2025-yil 30-dekabrdagi <strong>840-son qaror</strong> tahririda, 2026-yil 6-yanvardan kuchga kirgan).
+          </p>
+          <ul class="mt-2 space-y-1 text-xs text-slate-700">
+            <li>• Baholar faqat <strong>HEMIS</strong> tizimidagi rasmiy transkript orqali olinadi;</li>
+            <li>• OTM bosqichi <strong>may–iyul</strong> oylarida, vazirlik tizimi <strong>my.edu.uz</strong> orqali <strong>1–15-avgust</strong> kunlari;</li>
+            <li>• Ekspert ballari 24 soat ichida e’lon qilinadi, apellyatsiya muddati — <strong>48 soat</strong>;</li>
+            <li>• BMBA test sinovlaridan o‘tish chegarasi — kamida <strong>55%</strong>.</li>
+          </ul>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <a href="https://lex.uz/uz/docs/-7967393" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center rounded-lg bg-[#0052CC] px-3 py-1.5 text-xs font-bold text-white hover:bg-blue-700">
+              Lex.uz: VMQ-840 qarorni ochish ↗
+            </a>
+            <a href="https://lex.uz/acts/-1399382" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center rounded-lg border border-blue-200 bg-white px-3 py-1.5 text-xs font-bold text-[#0052CC] hover:bg-blue-50">
+              Lex.uz: VMQ-226 Nizom ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="rounded-xl border border-emerald-100 bg-emerald-50/70 p-4">
+          <p class="font-bold text-[#00875A]">2. TKTI “Atoqli olimlar” ichki stipendiyasi Nizomi (2026-yil sentabr)</p>
+          <p class="mt-1 text-xs leading-relaxed">
+            PQ-61-son qaror hamda VMQ-59-son qaror (VMQ-353 o‘zgartirishlari bilan) asosida TKTI Ilmiy ishlar va innovatsiyalar bo‘yicha prorektori tomonidan tasdiqlangan ichki Nizom.
+          </p>
+          <ul class="mt-2 space-y-1 text-xs text-slate-700">
+            <li>• 6 ta nom: akademik Xusniddin Rustamov, To‘lqin Mirkomilov, Anna Glushenkova, Karim Ahmedov, Zokirjon Salimov va xalq shoiri Ibroyim Yusupov;</li>
+            <li>• 1–15-oktabr fakultet saralashi, 15–20-oktabr institut saralashi;</li>
+            <li>• Noyabrdan boshlab <strong>10 oy davomida 100% gacha</strong> qo‘shimcha oylik stipendiya to‘lanadi.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL 2: ADMIN PASSWORD ==================== -->
+  <div id="admin-auth-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 p-4 backdrop-blur-sm">
+    <div class="w-full max-w-sm rounded-2xl bg-white p-6 shadow-2xl fade-in">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-extrabold text-slate-900">Admin panelga kirish</h3>
+        <button type="button" onclick="closeAdminAuth()" class="rounded-lg p-1 text-slate-400 hover:bg-slate-100">✕</button>
+      </div>
+      <p class="mt-1 text-xs text-slate-500">Ro‘yxatdan o‘tgan talabalar bazasini ko‘rish uchun maxsus parolni kiriting:</p>
+
+      <form id="admin-auth-form" class="mt-4 space-y-3">
+        <input type="password" id="admin-password-input" autocomplete="current-password" placeholder="Parolni kiriting..." required
+               class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-[#0052CC] focus:outline-none" />
+        <p id="admin-auth-error" class="hidden text-xs font-semibold text-rose-600">Parol noto‘g‘ri! Qaytadan urinib ko‘ring.</p>
+        <button type="submit" class="w-full rounded-xl bg-[#071a3d] py-2.5 text-xs font-bold text-white hover:bg-[#0052CC] transition">
+          Kirish
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL 3: ADMIN DASHBOARD ==================== -->
+  <div id="admin-dashboard-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/70 p-3 sm:p-6 backdrop-blur-sm">
+    <div class="flex max-h-[92vh] w-full max-w-6xl flex-col rounded-2xl bg-white shadow-2xl fade-in">
+      <!-- Header -->
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 px-6 py-4">
+        <div>
+          <h3 class="text-lg font-extrabold text-slate-900">TKTI Iqtidorli Talabalar — Nomzodlar Bazasi</h3>
+          <p class="text-xs text-slate-500">Ro‘yxatdan o‘tgan talabalar boshqaruvi</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="exportRegistrationsCSV()"
+                  class="rounded-xl bg-[#00875A] px-3.5 py-2 text-xs font-bold text-white shadow-sm hover:bg-emerald-700 transition">
+            Excel (CSV) yuklab olish
+          </button>
+          <button type="button" onclick="logoutAdmin()" class="rounded-xl border border-slate-200 px-3 py-2 text-xs font-bold">Chiqish</button><button type="button" onclick="closeAdminDashboard()"
+                  class="rounded-xl border border-slate-200 bg-slate-100 px-3 py-2 text-xs font-bold text-slate-700 hover:bg-slate-200">
+            Yopish ✕
+          </button>
+        </div>
+      </div>
+
+      <!-- Stats & Filters -->
+      <div class="border-b border-slate-100 bg-slate-50 px-6 py-4 space-y-3">
+        <div class="grid grid-cols-2 gap-2.5 sm:grid-cols-5" id="admin-stats-grid">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="flex flex-col gap-2.5 sm:flex-row">
+          <input type="text" id="admin-search" oninput="renderAdminTable()" placeholder="Ism, fakultet, guruh yoki telefon bo‘yicha qidirish..."
+                 class="flex-1 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-xs focus:border-[#0052CC] focus:outline-none" />
+          <select id="admin-filter-scholarship" onchange="renderAdminTable()"
+                  class="rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-xs focus:border-[#0052CC] focus:outline-none">
+            <option value="all">Barcha stipendiyalar</option>
+            <option value="Prezident davlat stipendiyasi">Prezident davlat stipendiyasi</option>
+            <option value="Islom Karimov nomli stipendiya">Islom Karimov nomli stipendiya</option>
+            <option value="Abu Rayhon Beruniy nomli stipendiya">Abu Rayhon Beruniy nomli stipendiya</option>
+            <option value="Atoqli olimlar stipendiyasi (TKTI ichki)">Atoqli olimlar stipendiyasi (TKTI ichki)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Table -->
+      <div class="flex-1 overflow-auto px-6 py-4">
+        <table class="w-full min-w-[720px] border-collapse text-left text-xs">
+          <thead>
+            <tr class="border-b border-slate-200 bg-slate-50 text-slate-600">
+              <th class="px-3 py-2.5 font-bold">T/r</th>
+              <th class="px-3 py-2.5 font-bold">Ism va familiya</th>
+              <th class="px-3 py-2.5 font-bold">Fakultet</th>
+              <th class="px-3 py-2.5 font-bold">Guruh</th>
+              <th class="px-3 py-2.5 font-bold">Stipendiya turi</th>
+              <th class="px-3 py-2.5 font-bold">Telefon</th>
+              <th class="px-3 py-2.5 font-bold">Sana</th>
+              <th class="px-3 py-2.5 font-bold text-right">Amal</th>
+            </tr>
+          </thead>
+          <tbody id="admin-table-body" class="divide-y divide-slate-100">
+            <tr>
+              <td colspan="8" class="py-8 text-center text-slate-400">Ma’lumotlar yuklanmoqda...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ONLINE APP SCRIPT ==================== -->
+  <script src="/app.js" defer></script>
+
+  <!-- ==================== UI INTERACTION & DATA SCRIPT ==================== -->
+  <script>
+    // 1. SCHOLARSHIPS DATA
+    const scholarshipsData = {
+      prezident: {
+        badge: "O‘zbekiston Respublikasi Prezidentining davlat stipendiyasi (VMQ-226 / VMQ-840)",
+        title: "O‘zbekiston Respublikasi Prezidentining davlat stipendiyasi",
+        subtitle: "Respublikadagi eng nufuzli stipendiya — 22 ta tanlov yo‘nalishi bo‘yicha (har bir yo‘nalishga 1 tadan kvota).",
+        who: [
+          "Bakalavriat (kunduzgi ta’lim, oxirgi 2 kurs) va Magistratura talabalari;",
+          "Butun o‘qish davrida barcha fanlardan faqat a’lo (5) baholarga o‘qiyotganlar (HEMIS transkripti orqali tasdiqlanadi);",
+          "Bakalavriat yo‘nalishiga mos mavzuda kamida 2 ta e’lon qilingan ilmiy-tadqiqot ishi (maqola, tezis) mavjud bo‘lishi shart;",
+          "Davlat tili va bitta xorijiy tilni (MDH tillaridan tashqari) kamida B1 darajada bilish + til kafedrasida suhbat."
+        ],
+        scoring: [
+          { name: "Asosiy 2 ta ilmiy-tadqiqot ishi (har biri 15 ballgacha)", ball: "30 ballgacha" },
+          { name: "Qolgan barcha ilmiy-tadqiqot ishlari jamlanmasi", ball: "10 ballgacha" },
+          { name: "Erishgan yutuqlari (Davlat mukofoti, olimpiada, ko‘rik-tanlov, patent/ixtiro)", ball: "20 ballgacha" },
+          { name: "Til bilish sertifikati (B1 dan kam bo‘lmagan milliy/xalqaro sertifikat)", ball: "10 ballgacha" },
+          { name: "BMBA maxsus test sinovlari (O‘zbekiston tarixi, IT, Chet tili)", ball: "30 ballgacha" }
+        ],
+        timeline: "OTM bosqichi: May – Iyul | my.edu.uz ga yuklash: 1 – 15-avgust | Vazirlik ko‘rib chiqishi: 10 – 25-sentabr | Ekspert bali 24 soatda e’lon qilinadi, apellyatsiya — 48 soat.",
+        privilege: "Magistratura va tayanch doktoranturaga tanlovlarsiz davlat granti asosida qabul qilinadi hamda “Prezident stipendiyasining sohibi” guvohnomasi beriladi."
+      },
+      karimov: {
+        badge: "Nomli davlat stipendiyasi (VMQ-226 / VMQ-840)",
+        title: "Islom Karimov nomli davlat stipendiyasi",
+        subtitle: "Har bir davlat oliy ta’lim muassasasining bakalavriat kunduzgi ta’lim shakli uchun alohida 1 ta kvota ajratiladi.",
+        who: [
+          "Bakalavriat kunduzgi ta’lim shaklining oxirgi ikki kursida a’lo baholarga o‘qiyotgan talabalar;",
+          "Ilmiy-tadqiqot va ijodiy ishlarda faol ishtiro‘k etayotgan, konferensiya va tanlovlarda qatnashgan nomzodlar;",
+          "O‘zbekiston tarixini chuqur bilishi hamda davlat tili va bitta xorijiy tilni (MDH tillaridan tashqari) bilishi;",
+          "Ta’lim bosqichi davomida avval nomli davlat stipendiyasi sohibi bo‘lmagan talabalar (qayta qatnashish mumkin emas)."
+        ],
+        scoring: [
+          { name: "Asosiy 2 ta ilmiy-tadqiqot ishi (har biri 15 ballgacha)", ball: "30 ballgacha" },
+          { name: "Qolgan ilmiy-tadqiqot ishlari", ball: "10 ballgacha" },
+          { name: "Erishgan yutuqlari (olimpiada, tanlovlar g‘olibligi, patentlar)", ball: "20 ballgacha" },
+          { name: "Til bilish sertifikati (kamida B1 daraja)", ball: "10 ballgacha" },
+          { name: "BMBA maxsus test sinovlari (O‘zbekiston tarixi, IT, Chet tili)", ball: "30 ballgacha" }
+        ],
+        timeline: "OTM bosqichi: May – Iyul | my.edu.uz ga yuklash: 1 – 15-avgust | Vazirlik hay’ati tasdig‘i: Sentabr | To‘lov: 1-sentabrdan 1 o‘quv yili davomida.",
+        privilege: "Bakalavriat yo‘nalishiga mos mutaxassislik bo‘yicha magistraturaga tanlovlarsiz davlat granti asosida o‘qishga qabul qilinadi."
+      },
+      beruniy: {
+        badge: "Texnika va kimyo-texnologiya yo‘nalishlari uchun asosiy stipendiya (VMQ-226 / VMQ-840)",
+        title: "Abu Rayhon Beruniy nomli davlat stipendiyasi",
+        subtitle: "TKTI talabalarining mutaxassisligiga (kimyo, neft-gaz, oziq-ovqat, muhandislik va texnologiya) eng mos nomli davlat stipendiyasi.",
+        who: [
+          "Texnika, kimyo-texnologiya, muhandislik va ishlab chiqarish yo‘nalishlarida kunduzgi ta’limning oxirgi 2 kursida a’lo o‘qiyotgan bakalavrlar;",
+          "Mutaxassislik fanlari bo‘yicha ilmiy maqolalar, laboratoriya ishlanmalari, patent/DGU guvohnoma yoki startap loyihalariga ega talabalar;",
+          "Kamida B1 darajadagi xorijiy til sertifikatiga ega bo‘lish va til kafedrasida suhbatdan o‘tish;",
+          "BMBA maxsus test sinovlaridan kamida 55% ball to‘plash."
+        ],
+        scoring: [
+          { name: "Asosiy 2 ta ilmiy-tadqiqot ishi (mutaxassislikka mosligiga ustuvorlik beriladi)", ball: "30 ballgacha" },
+          { name: "Qolgan ilmiy-tadqiqot ishlari", ball: "10 ballgacha" },
+          { name: "Erishgan yutuqlari (patent, ixtiro, startap tanlovi, olimpiada)", ball: "20 ballgacha" },
+          { name: "Til bilish sertifikati (kamida B1 daraja)", ball: "10 ballgacha" },
+          { name: "BMBA maxsus test sinovlari (O‘zbekiston tarixi, IT, Chet tili)", ball: "30 ballgacha" }
+        ],
+        timeline: "OTM Kengashi saralashi: May – Iyul | my.edu.uz platformasi: 1 – 15-avgust | Test va ekspertiza: Avgust – Sentabr | 1-sentabrdan tayinlanadi.",
+        privilege: "Magistraturaga mos mutaxassislik bo‘yicha tanlovlarsiz davlat granti asosida kirish huquqi va yuqori oylik stipendiya."
+      },
+      atoqli: {
+        badge: "TKTI Ichki Nizomi (2026-yil sentabr • PQ-61 va VMQ-59 asosida)",
+        title: "TKTI “Atoqli olimlar” ichki stipendiyasi (6 ta nomdagi stipendiya)",
+        subtitle: "Institutning byudjetdan tashqari mablag‘lari hisobidan to‘lanadigan qo‘shimcha rag‘batlantiruvchi stipendiya (boshqa stipendiyalarni cheklamaydi!).",
+        who: [
+          "Kunduzgi bakalavriat talabalari (grant yoki kontrakt — stipendiyali/stipendiyasiz farqi yo‘q); 1-kurslar 2-semestrdan qatnashishi mumkin;",
+          "Avvalgi semestrdan akademik qarzi bo‘lmasligi va amal qiladigan kamida B1 darajadagi chet tili sertifikati bo‘lishi shart;",
+          "Quyidagi 6 ta nomdan bittasiga ariza beriladi: akademik Xusniddin Rustamov, To‘lqin Mirkomilov, Anna Glushenkova, Karim Ahmedov, Zokirjon Salimov, xalq shoiri Ibroyim Yusupov;",
+          "Maqola, innovatsion ishlanma, startap/intellektual mulk yoki olimpiada/tanlov yutuqlaridan kamida bittasi bo‘lishi kerak."
+        ],
+        scoring: [
+          { name: "Akademik o‘zlashtirish (avvalgi semestr o‘rtaca bahosi)", ball: "15 ballgacha" },
+          { name: "Ilmiy-tadqiqot ishlari (mazmuni va ilmiy yangiligi)", ball: "20 ballgacha" },
+          { name: "Innovatsiya, startap, grant va intellektual mulk (amaliy ahamiyati va shaxsiy hissa)", ball: "20 ballgacha" },
+          { name: "Olimpiada, tanlov va jamoat faolligi (ishtiro‘k 5, sovrinli o‘rin 8, jamoat faolligi 2)", ball: "10 ballgacha" },
+          { name: "Chet tili sertifikati (B1 = 10 ball; B2 = 12 ball; C1 va yuqori = 15 ball)", ball: "15 ballgacha" },
+          { name: "Komissiya oldida taqdimot va suhbat", ball: "20 ballgacha" }
+        ],
+        timeline: "1-bosqich (Fakultet saralashi): 1 – 15-oktabr | 2-bosqich (Institut saralashi): 15 – 20-oktabr | Minimal o‘tish bali: 60 ball | Apellyatsiya: 5 ish kuni ichida.",
+        privilege: "Noyabr oyidan boshlab 10 oy davomida amaldagi (yoki bazaviy) stipendiyaga qo‘shimcha ravishda 100% gacha oylik to‘lov!"
+      }
+    };
+
+    function selectScholarship(key) {
+      const data = scholarshipsData[key];
+      if (!data) return;
+
+      document.querySelectorAll('.scholarship-card').forEach((card) => {
+        card.classList.remove('border-amber-400', 'border-[#0052CC]', 'border-[#00875A]', 'border-purple-500', 'shadow-md');
+        card.classList.add('border-slate-200', 'shadow-sm');
+      });
+
+      const activeCard = document.getElementById('card-' + key);
+      if (activeCard) {
+        activeCard.classList.remove('border-slate-200', 'shadow-sm');
+        activeCard.classList.add('shadow-md');
+        if (key === 'prezident') activeCard.classList.add('border-amber-400');
+        if (key === 'karimov') activeCard.classList.add('border-[#0052CC]');
+        if (key === 'beruniy') activeCard.classList.add('border-[#00875A]');
+        if (key === 'atoqli') activeCard.classList.add('border-purple-500');
+      }
+
+      const detailEl = document.getElementById('scholarship-detail');
+      detailEl.innerHTML = `
+        <div class="fade-in">
+          <span class="inline-block rounded-full bg-blue-50 px-3 py-1 text-xs font-bold text-[#0052CC]">${data.badge}</span>
+          <h3 class="mt-2 text-xl font-extrabold text-slate-900 sm:text-2xl">${data.title}</h3>
+          <p class="mt-1 text-sm text-slate-600">${data.subtitle}</p>
+
+          <div class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
+            <div class="rounded-xl border border-slate-100 bg-slate-50/80 p-4">
+              <h4 class="text-sm font-extrabold text-slate-900">1. Kimlar qatnasha oladi va asosiy talablar?</h4>
+              <ul class="mt-3 space-y-2 text-xs text-slate-700 sm:text-sm leading-relaxed">
+                ${data.who.map(item => `<li class="flex items-start gap-2"><span class="mt-0.5 text-[#00875A] font-bold">✓</span><span>${item}</span></li>`).join('')}
+              </ul>
+            </div>
+
+            <div class="rounded-xl border border-slate-100 bg-slate-50/80 p-4">
+              <h4 class="text-sm font-extrabold text-slate-900">2. Baholash mezoni (Jami 100 ball)</h4>
+              <div class="mt-3 space-y-2">
+                ${data.scoring.map(row => `
+                  <div class="flex items-center justify-between gap-2 rounded-lg bg-white px-3 py-2 text-xs border border-slate-100">
+                    <span class="text-slate-700 font-medium">${row.name}</span>
+                    <span class="shrink-0 rounded-md bg-blue-50 px-2 py-0.5 font-extrabold text-[#0052CC]">${row.ball}</span>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4 text-xs text-slate-800">
+              <p class="font-bold text-amber-900">O‘tkazish muddatlari va tartibi:</p>
+              <p class="mt-1 leading-relaxed">${data.timeline}</p>
+            </div>
+            <div class="rounded-xl border border-emerald-200 bg-emerald-50/60 p-4 text-xs text-slate-800">
+              <p class="font-bold text-emerald-900">G‘olibga beriladigan asosiy imtiyoz:</p>
+              <p class="mt-1 leading-relaxed">${data.privilege}</p>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // 2. 100-POINT DUAL-MODE CALCULATOR
+    let calcMode = 'davlat';
+    const calcConfigs = {
+      davlat: {
+        badge: "Davlat stipendiyalari (VMQ-840 • 100 ball)",
+        minPass: "Testdan kamida 55% (16.5 / 30 ball)",
+        sliders: [
+          { id: 'd1', label: 'Asosiy 2 ta ilmiy ish (har biri 15 ballgacha)', max: 30, step: 1, val: 20 },
+          { id: 'd2', label: 'Qolgan ilmiy ishlar', max: 10, step: 1, val: 6 },
+          { id: 'd3', label: 'Yutuqlar (olimpiada, tanlov, patent, startap)', max: 20, step: 1, val: 12 },
+          { id: 'd4', label: 'Til sertifikati (B1–C1 daraja)', max: 10, step: 1, val: 8 },
+          { id: 'd5', label: 'BMBA test sinovlari (Tarix, IT, Chet tili)', max: 30, step: 0.5, val: 21 }
+        ]
+      },
+      atoqli: {
+        badge: "Atoqli olimlar (TKTI • 100 ball)",
+        minPass: "Komissiya umumiy bali kamida 60 ball",
+        sliders: [
+          { id: 'a1', label: 'Akademik o‘zlashtirish (o‘rtaca baho)', max: 15, step: 1, val: 13 },
+          { id: 'a2', label: 'Ilmiy-tadqiqot ishlari', max: 20, step: 1, val: 14 },
+          { id: 'a3', label: 'Innovatsiya, startap va grant', max: 20, step: 1, val: 12 },
+          { id: 'a4', label: 'Olimpiada, tanlov va jamoat faolligi', max: 10, step: 1, val: 7 },
+          { id: 'a5', label: 'Chet tili sertifikati (B1=10, B2=12, C1+=15)', max: 15, step: 1, val: 10 },
+          { id: 'a6', label: 'Taqdimot va suhbat', max: 20, step: 1, val: 15 }
+        ]
+      }
+    };
+
+    function setCalcMode(mode) {
+      calcMode = mode;
+      const btnDavlat = document.getElementById('btn-calc-davlat');
+      const btnAtoqli = document.getElementById('btn-calc-atoqli');
+
+      if (mode === 'davlat') {
+        btnDavlat.className = "rounded-lg bg-[#0052CC] px-4 py-2 text-xs font-bold text-white transition";
+        btnAtoqli.className = "rounded-lg px-4 py-2 text-xs font-bold text-slate-600 hover:text-slate-900 transition";
+      } else {
+        btnAtoqli.className = "rounded-lg bg-[#00875A] px-4 py-2 text-xs font-bold text-white transition";
+        btnDavlat.className = "rounded-lg px-4 py-2 text-xs font-bold text-slate-600 hover:text-slate-900 transition";
+      }
+
+      renderCalcSliders();
+      updateCalcScore();
+    }
+
+    function renderCalcSliders() {
+      const cfg = calcConfigs[calcMode];
+      const container = document.getElementById('calc-sliders-container');
+      document.getElementById('calc-mode-badge').textContent = cfg.badge;
+      document.getElementById('calc-min-pass').textContent = cfg.minPass;
+
+      container.innerHTML = cfg.sliders.map((s, idx) => `
+        <div>
+          <div class="flex items-center justify-between text-xs font-bold text-slate-700 mb-1.5">
+            <span>${s.label}</span>
+            <span class="rounded-md bg-slate-100 px-2 py-0.5 text-[#0052CC]" id="val-${s.id}">${s.val} / ${s.max}</span>
+          </div>
+          <input type="range" min="0" max="${s.max}" step="${s.step}" value="${s.val}"
+                 oninput="handleSliderChange(${idx}, this.value)" class="w-full" />
+        </div>
+      `).join('');
+    }
+
+    function handleSliderChange(index, newVal) {
+      const sliderObj = calcConfigs[calcMode].sliders[index];
+      sliderObj.val = parseFloat(newVal);
+      document.getElementById('val-' + sliderObj.id).textContent = `${sliderObj.val} / ${sliderObj.max}`;
+      updateCalcScore();
+    }
+
+    function updateCalcScore() {
+      const sliders = calcConfigs[calcMode].sliders;
+      const total = sliders.reduce((sum, s) => sum + s.val, 0);
+      document.getElementById('calc-total-score').textContent = Number.isInteger(total) ? total : total.toFixed(1);
+      document.getElementById('calc-progress-bar').style.width = `${Math.min(100, total)}%`;
+
+      const statusBox = document.getElementById('calc-status-box');
+      if (calcMode === 'davlat') {
+        const testScore = sliders[4].val;
+        if (testScore < 16.5) {
+          statusBox.innerHTML = `<strong>Diqqat!</strong> BMBA test balingiz <strong>${testScore} ball</strong> (55% dan kam). Umumiy balingiz yuqori bo‘lsa ham, testdan kamida <strong>16.5 ball</strong> to‘plash majburiy!`;
+        } else if (total >= 80) {
+          statusBox.innerHTML = `<strong>Ajoyib natija (${total} ball)!</strong> Siz Prezident va nomli davlat stipendiyalari g‘olibligi uchun juda yuqori imkoniyatga egasiz.`;
+        } else if (total >= 60) {
+          statusBox.innerHTML = `<strong>Yaxshi ko‘rsatkich (${total} ball).</strong> Raqobatda ustun kelish uchun qo‘shimcha patent, startap yutug‘u yoki B2 til sertifikatini qo‘shing.`;
+        } else {
+          statusBox.innerHTML = `<strong>Tayyorgarlikni kuchaytirish kerak (${total} ball).</strong> Kamida 2 ta sifatli ilmiy maqola va til sertifikatini tayyorlang.`;
+        }
+      } else {
+        if (total < 60) {
+          statusBox.innerHTML = `<strong>O‘tish chegarasidan past (${total} ball).</strong> Nizom bo‘yicha Atoqli olimlar stipendiyasiga tavsiya etilish uchun kamida <strong>60 ball</strong> to‘plash zarur.`;
+        } else if (total >= 80) {
+          statusBox.innerHTML = `<strong>G‘oliblikka asosiy nomzod (${total} ball)!</strong> Hujjatlaringizni 1–15-oktabr oralig‘ida fakultet kengashiga taqdim eting.`;
+        } else {
+          statusBox.innerHTML = `<strong>O‘tish chegarasidan o‘tdingiz (${total} ball).</strong> Komissiya suhbati va taqdimotga (20 ball) puxta tayyorlansangiz, g‘olib bo‘lish imkoniyatingiz yuqori!`;
+        }
+      }
+    }
+
+    // 3. COURSE CHECKLISTS (in-memory session state)
+    const courseRoadmaps = {
+      '1-kurs': {
+        title: "1-kurs talabasi uchun harakatlar rejasi (Poydevor)",
+        subtitle: "2-semestrdan “Atoqli olimlar” stipendiyasiga ariza topshirish uchun poydevor qo‘yish",
+        tasks: [
+          "1- va 2-semestr fanlarini akademik qarzsiz, faqat «5» (a’lo) baholarga yakunlash;",
+          "Kafedradan o‘zingizga mos ilmiy rahbar tanlash va kichik tadqiqot mavzusi olish;",
+          "Chet tilini (ingliz, nemis yoki fransuz) kamida B1 darajada o‘rganishni boshlash;",
+          "TKTI «Startaplar klubi»ga a’zo bo‘lish va jamoaviy loyihalarda qatnashish;",
+          "Respublika konferensiyasida ilk tezis yoki ilmiy maqola chop ettirish."
+        ]
+      },
+      '2-kurs': {
+        title: "2-kurs talabasi uchun harakatlar rejasi (Ilk g‘alaba)",
+        subtitle: "Atoqli olimlar stipendiyasini yutish va katta davlat stipendiyalariga portfel yig‘ısh",
+        tasks: [
+          "Kamida B1 yoki B2 darajadagi rasmiy milliy/xalqaro til sertifikatini qo‘lga kiritish;",
+          "Oktabr oyida TKTI «Atoqli olimlar» (6 ta nomdan biri) tanlovida qatnashish;",
+          "Mutaxassislik yo‘nalishida kamida 2 ta ilmiy jurnal maqolasi chop ettirish;",
+          "Startap loyiha yoki DGU (dasturiy mahsulot) / ixtiro guvohnomasini rasmiylashtirish;",
+          "Fan olimpiadalari yoki innovatsion g‘oyalar ko‘rik-tanlovlarida sovrinli o‘rin olish."
+        ]
+      },
+      '3-kurs': {
+        title: "3-kurs talabasi uchun harakatlar rejasi (Asosiy start)",
+        subtitle: "Prezident, Islom Karimov va Abu Rayhon Beruniy stipendiyalariga hujjat topshirish yili!",
+        tasks: [
+          "HEMIS tizimidagi barcha semestr baholari «a’lo» ekanligini tekshirish;",
+          "BMBA test sinovlari (O‘zbekiston tarixi, IT, Chet tili) bo‘yicha 55%+ darajaga tayyorlanish;",
+          "May–iyul oylarida TKTI Kengashi saralash bosqichiga hujjatlar papkasini topshirish;",
+          "1–15-avgust kunlari my.edu.uz elektron tizimiga barcha hujjatlarni yuklash;",
+          "Ekspertiza natijalarini kuzatish (24 soat) va test/suhbat bosqichlaridan muvaffaqiyatli o‘tish."
+        ]
+      },
+      '4-kurs': {
+        title: "4-kurs talabasi uchun harakatlar rejasi (Final marra)",
+        subtitle: "Bitiruvchi kursda davlat stipendiyasi sohibi bo‘lish va magistraturaga imtiyozli kirish",
+        tasks: [
+          "Avvalgi ilmiy ishlarni tizimlashtirib, eng kuchli 2 ta asosiy maqolani ajratib olish;",
+          "Amal qilish muddati o‘tmagan til sertifikati (kamida B1) va til kafedrasi suhbatidan o‘tish;",
+          "Bitiruv malakaviy ishini amaliy natija (patent, dalolatnoma yoki startap) bilan bog‘lash;",
+          "May–iyul oylarida institut bosqichida qatnashib, 1–15-avgustda my.edu.uz ga hujjat topshirish;",
+          "G‘oliblik guvohnomasi orqali magistraturaga tanlovlarsiz davlat granti asosida hujjat topshirish."
+        ]
+      },
+      'magistr': {
+        title: "Magistratura talabasi uchun harakatlar rejasi",
+        subtitle: "Magistrlar uchun Prezident davlat stipendiyasi (4 ta asosiy ilmiy ish + suhbat)",
+        tasks: [
+          "Magistratura davrida yaratilgan kamida 4 ta asosiy ilmiy-tadqiqot ishini (har biri 10 ballgacha) tayyorlash;",
+          "Nufuzli ilmiy jurnallarda yakka mualliflikdagi maqolalar sonini oshirish;",
+          "BMBA testlari (Tarix, IT, Chet tili) dan kamida 55% ball to‘plash;",
+          "Eng yuqori ball olgan TOP-3 nomzod qatorida Komissiya bilan suhbatga (islohotlar va dissertatsiya mavzusi chet tilida) tayyorlanish;",
+          "Sovrindorlik guvohnomasi bilan tayanch doktoranturaga (PhD) tanlovlarsiz qabul qilinish."
+        ]
+      }
+    };
+
+    let currentCourse = '1-kurs';
+    let checkedState = {};
+    try { checkedState = JSON.parse(localStorage.getItem('tkti-checklist') || '{}'); } catch {}
+
+    function selectCourse(courseKey) {
+      currentCourse = courseKey;
+      document.querySelectorAll('.course-tab').forEach((btn) => {
+        if (btn.dataset.course === courseKey) {
+          btn.className = "course-tab rounded-xl bg-[#0052CC] px-4 py-2.5 text-xs font-bold text-white shadow-sm transition sm:text-sm";
+        } else {
+          btn.className = "course-tab rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-bold text-slate-700 hover:border-[#0052CC] transition sm:text-sm";
+        }
+      });
+      renderCourseChecklist();
+    }
+
+    function toggleChecklistItem(courseKey, idx) {
+      const itemKey = `${courseKey}_${idx}`;
+      checkedState[itemKey] = !checkedState[itemKey];
+      try { localStorage.setItem('tkti-checklist', JSON.stringify(checkedState)); } catch {}
+      renderCourseChecklist();
+    }
+
+    function renderCourseChecklist() {
+      const data = courseRoadmaps[currentCourse];
+      document.getElementById('course-title').textContent = data.title;
+      document.getElementById('course-subtitle').textContent = data.subtitle;
+
+      let doneCount = 0;
+      const html = data.tasks.map((task, idx) => {
+        const isChecked = !!checkedState[`${currentCourse}_${idx}`];
+        if (isChecked) doneCount++;
+        return `
+          <label class="flex cursor-pointer items-start gap-3 rounded-xl border ${isChecked ? 'border-emerald-200 bg-emerald-50/60' : 'border-slate-200 bg-slate-50/60'} p-3.5 transition hover:border-[#0052CC]/40">
+            <input type="checkbox" ${isChecked ? 'checked' : ''} onchange="toggleChecklistItem('${currentCourse}', ${idx})"
+                   class="mt-0.5 h-4 w-4 rounded border-slate-300 text-[#00875A] focus:ring-[#00875A]" />
+            <span class="text-xs sm:text-sm ${isChecked ? 'line-through text-slate-400' : 'text-slate-800 font-medium'}">${task}</span>
+          </label>
+        `;
+      }).join('');
+
+      document.getElementById('course-checklist-items').innerHTML = html;
+      document.getElementById('course-progress-badge').textContent = `${doneCount} / ${data.tasks.length} bajarildi`;
+    }
+
+    // 4. MODALS & ADMIN AUTH
+    function openRulesModal() {
+      const m = document.getElementById('rules-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+    function closeRulesModal() {
+      const m = document.getElementById('rules-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function openAdminAuth() {
+      document.getElementById('admin-auth-error').classList.add('hidden');
+      document.getElementById('admin-password-input').value = '';
+      const m = document.getElementById('admin-auth-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+      setTimeout(() => document.getElementById('admin-password-input').focus(), 50);
+    }
+    function closeAdminAuth() {
+      const m = document.getElementById('admin-auth-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+
+
+    function closeAdminDashboard() {
+      const dash = document.getElementById('admin-dashboard-modal');
+      dash.classList.add('hidden');
+      dash.classList.remove('flex');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      selectScholarship('prezident');
+      setCalcMode('davlat');
+      renderCourseChecklist();
+    });
+  </script>
+</body>
+</html>
