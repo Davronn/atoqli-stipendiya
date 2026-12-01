@@ -1,3 +1,5 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
 [build]
   command = "npm run build"
   publish = "public"
@@ -21,3 +23,14 @@
   for = "/api/*"
   [headers.values]
     Cache-Control = "no-store"
+
+# Direct visits and refreshes at /admin load the separate admin page.
+[[redirects]]
+  from = "/admin"
+  to = "/admin.html"
+  status = 200
+
+[[redirects]]
+  from = "/admin/"
+  to = "/admin.html"
+  status = 200
