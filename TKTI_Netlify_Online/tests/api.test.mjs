@@ -101,14 +101,14 @@ test('missing configuration and unavailable database fail without leaking secret
 test('frontend escapes names, filters rows and escapes CSV formulas',async()=>{
   const elements=new Map();let downloaded;
   const el=id=>{
-    if(!elements.has(id))elements.set(id,{value:id==='admin-filter-scholarship'?'all':'',innerHTML:'',addEventListener(){},classList:{contains:()=>true}});
+    if(!elements.has(id))elements.set(id,{value:id==='admin-filter-scholarship'?'all':'',innerHTML:'',addEventListener(){},classList:{contains:()=>true,add(){},remove(){}},focus(){}});
     return elements.get(id);
   };
   const context=vm.createContext({document:{getElementById:el,addEventListener(){},createElement:()=>({click(){},remove(){}}),body:{appendChild(){}}},
     setInterval(){},setTimeout(fn){fn();},URL:{createObjectURL(blob){downloaded=blob;return 'blob:test';},revokeObjectURL(){}},Blob,
     fetch:async()=>({ok:true,json:async()=>({authenticated:false})}),alert(){}});
   context.window=context;
-  vm.runInContext(readFileSync(new URL('../public/app.js',import.meta.url),'utf8'),context);
+  vm.runInContext(readFileSync(new URL('../public/admin.js',import.meta.url),'utf8'),context);
   vm.runInContext(`registrationsList=[{id:1,fullName:'<img src=x onerror=alert(1)>',faculty:'=1+1',group:'ATT',scholarship:'${scholarships[0]}',phone:'+998901234567',dateString:'01.12.2026'}];renderAdminTable();exportRegistrationsCSV();`,context);
   assert.ok(!el('admin-table-body').innerHTML.includes('<img'));
   assert.match(el('admin-table-body').innerHTML,/&lt;img/);
